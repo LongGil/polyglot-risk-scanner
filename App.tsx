@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import Header from './components/Header';
+import TopBanner from './components/TopBanner';
 import InputSection from './components/InputSection';
 import Button from './components/Button';
 import ResultsTable from './components/ResultsTable';
@@ -244,6 +245,7 @@ const App: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 font-sans pb-20">
+      <TopBanner />
       <Header onOpenSettings={() => setIsSettingsOpen(true)} />
 
       <main className="max-w-7xl mx-auto px-4 pt-8">
